@@ -1,0 +1,30 @@
+:root {
+    --ink: #14203a;
+    --muted: #586680;
+    --accent: #2549d7;
+    --accent-dark: #1934a0;
+    --soft: #e6eeff;
+    --line: #dce4f1;
+}
+body { background: #f1f4fa; }
+.rail { background: #121d36; }
+.brand small { color: #a6bde9; }
+.rail .nav[aria-current] { background: #263a68; color: white; }
+.phase-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: linear-gradient(112deg, #4169ee, #2849cb 49%, #142c91);
+    color: #fff;
+    box-shadow: 0 18px 34px #2848b825;
+}
+.phase-hero p { color: #eff4ff; }
+.phase-hero .core { background: linear-gradient(160deg, #f3f8ff, #80a9ff); color: #193abf; }
+.phase-hero .art { opacity: .8; }
+.phase-hero .btn.primary { color: #233caa; background: #fff; }
+.phase-hero .btn.ghost { color: #fff; background: #16319d; border-color: #91adff; }
+@media (max-width: 540px) {
+    .phase-hero .art { opacity: .42; }
+    .grid .metric { padding-inline: 8px; }
+    .grid .metric small { font-size: 11px; }
+}
