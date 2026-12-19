@@ -6,10 +6,10 @@
 
 ## نصب روی سرور تازه
 
-این نصب‌کننده برای Ubuntu 24.04 و نصب تازه طراحی شده است. DNS دامنه باید به سرور جدید اشاره کند و پورت‌های ۸۰ و ۴۴۳ برای گواهی TLS در دسترس باشند. برای نصب، OWNER را با نام حساب GitHub منتشرکننده جایگزین کنید.
+این نصب‌کننده برای Ubuntu 24.04 و نصب تازه طراحی شده است. DNS دامنه باید به سرور جدید اشاره کند و پورت‌های ۸۰ و ۴۴۳ برای گواهی TLS در دسترس باشند. روی سرور، این فرمان‌ها را اجرا کنید.
 
 ```bash
-git clone --branch v1.0.0-beta.1 https://github.com/OWNER/nurotunnel.git nurotunnel
+git clone --branch v1.0.0-beta.1 https://github.com/Nurozi/nurotunnel.git nurotunnel
 cd nurotunnel
 sudo bash install.sh
 ```
